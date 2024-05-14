@@ -1,5 +1,5 @@
 **Methods and Figures**
-Thurs 5/16 Maxine V2 to Katy and Jeff:
+Thurs 5/16 Maxine V2 to Katy and Jeff;
 Mon 5/20 Katy and Jeff edits completed 
 
 **Results**
