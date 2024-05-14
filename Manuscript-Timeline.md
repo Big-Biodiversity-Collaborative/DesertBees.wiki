@@ -24,4 +24,4 @@ Tues 6/11 Katy edits completed
 Wed 6/12 Maxine sends whole MS to Steve and Katy;
 Wed 6/19 Steve and Katy send back revisions;
 Tues 6/25 Maxine sends final approval to Steve and Katy;
-Thurs 6/27 Maxine uploads manuscript to Insects  
+Thurs 6/27 Maxine uploads manuscript to _Insects_  
